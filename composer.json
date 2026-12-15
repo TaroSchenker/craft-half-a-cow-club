@@ -1,0 +1,51 @@
+{
+  "name": "halfacowclub/craft-half-a-cow-club",
+  "description": "Standalone offline bulk beef share yield, hanging-to-packaged price, USDA primal cut breakdown, and chest/upright freezer space Twig calculator for Craft CMS 4 & 5.",
+  "type": "craft-plugin",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://halfacowclub.com",
+  "keywords": [
+    "craft",
+    "cms",
+    "craftcms",
+    "craft-plugin",
+    "twig",
+    "bulk beef",
+    "freezer beef",
+    "ranch",
+    "butcher",
+    "calculator"
+  ],
+  "authors": [
+    {
+      "name": "Half a Cow Club",
+      "email": "contact@halfacowclub.com",
+      "homepage": "https://halfacowclub.com"
+    }
+  ],
+  "support": {
+    "email": "contact@halfacowclub.com",
+    "docs": "https://halfacowclub.com/developers",
+    "source": "https://github.com/TaroSchenker/craft-half-a-cow-club",
+    "issues": "https://github.com/TaroSchenker/craft-half-a-cow-club/issues"
+  },
+  "require": {
+    "php": "^8.0.2",
+    "craftcms/cms": "^4.4.0 || ^5.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "halfacowclub\\crafthalfacowclub\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "Half a Cow Club Beef Calculator",
+    "handle": "half-a-cow-club",
+    "developer": "Half a Cow Club",
+    "developerUrl": "https://halfacowclub.com",
+    "documentationUrl": "https://halfacowclub.com/developers",
+    "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-half-a-cow-club/main/CHANGELOG.md",
+    "class": "halfacowclub\\crafthalfacowclub\\Plugin"
+  }
+}
